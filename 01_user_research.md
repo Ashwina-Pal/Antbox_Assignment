@@ -6,7 +6,7 @@
 - **Method:** Structured anonymous Google Form survey
 - **Sample size:** **n = 7** real responses *(noted honestly as a small directional sample, below the 15+ survey benchmark)*
 - **Who they were:** University student Organizing Committee (OC) members who handled participant queries, registrations, cancellations, escalations, and refund coordination — used as an operational proxy for B2B Customer Support Team Leads.
-- **Date collected:** 30 December 2026 (6:58 PM) – 31 December 2026 (02:26 AM IST)
+- **Date collected:** 30 December 2026 (6:58 PM IST) – 31 December 2026 (02:26 AM IST)
 
 ## 2. Anonymised Notes & Exact Word-for-Word Quotes
 
