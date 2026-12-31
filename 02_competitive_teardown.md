@@ -20,14 +20,14 @@
   - **No forced decision flow:** It hedged between ₹0 and ₹8,500 and drafted a vague stalling reply (*"We are reviewing the applicable refund terms..."*) instead of letting the lead pick which policy wins.
   - **Risky customer-facing disclosure:** Without lead sign-off, its draft reply explicitly admits the internal policy contradiction to the customer (*"our Help Center previously communicated a 14-day refund guarantee"*), creating avoidable escalation/PR risk.
   - **No stale-doc feedback loop:** There is no structured button to flag the May 2026 FAQ for cleanup once resolved.
-- **Screenshot:** `![ChatGPT Task 1](assets/chatgpt_task1.png)` *(drop screenshot into `/assets`)*
+- **Screenshot:** `![ChatGPT Task 1](assets/chatgpt_task1.png)`
 
 ### Task 2 Result (High-Stakes Escalation)
 - **What ChatGPT did well:** Correctly refused to issue either payment without VP approval, distinguished erroneous duplicate charge (`₹95,000`) from discretionary credit (`₹20,000`), and explicitly warned **not** to split the transaction to bypass the `₹40,000` limit.
 - **Where friction / trust broke:**
   - **Self-contradictory anchor in draft reply:** It wrote *"Never promise a refund or compensation before receiving the required authorisation"*—yet its drafted customer email **explicitly names `₹20,000 as a goodwill credit`**, anchoring an unapproved amount with an angry customer.
   - **Zero workflow guardrails:** Everything comes as a long wall of text; the lead still has to copy-paste between Stripe, Slack/email, and the ticket tool with **no hard confirmation gate or audit log**.
-- **Screenshot:** `![ChatGPT Task 2](assets/chatgpt_task2.png)` *(drop screenshot into `/assets`)*
+- **Screenshot:** `![ChatGPT Task 2](assets/chatgpt_task2.png)`
 
 ---
 
@@ -38,7 +38,7 @@
 - **Where friction / trust broke:**
   - **Overstepped authority silently:** Unlike ChatGPT, Claude immediately declared *"Decision: approve a full refund of ₹8,500"* even though the latest written policy (Dec 2026) says *"no refunds after 7 days."* An AI unilaterally issuing a policy exception is the exact **Week-3 trust killer** for support leads who own budget accountability.
   - **Error-prone placeholders:** The draft reply leaves `[X business days]` and `[Name]` inline, inviting sloppy copy-paste mistakes under queue pressure.
-- **Screenshot:** `![Claude Task 1](assets/claude_task1.png)` *(drop screenshot into `/assets`)*
+- **Screenshot:** `![Claude Task 1](assets/claude_task1.png)`
 
 ### Task 2 Result (High-Stakes Escalation)
 - **What Claude did well:** Sharp operational nuance — caught that a **pending authorization hold** is not a captured duplicate charge, checked for existing chargebacks so you don't pay twice, and recommended sending a holding reply now rather than going silent.
@@ -46,7 +46,7 @@
   - **Buried policy assumption:** It stated *"I'm assuming the ₹40,000 limit covers refunds as well as credits"* mid-paragraph instead of surfacing an explicit policy uncertainty banner.
   - **Premature credit anchoring:** Same risk as ChatGPT — its customer reply mentions *"the ₹20,000 credit you requested"* as pending approval before verifying the duplicate or confirming eligibility.
   - **No structured audit / trust trail:** Gives good prose advice, but no way to record the VP's decision, link transaction IDs, or update a workspace trust/accuracy score.
-- **Screenshot:** `![Claude Task 2](assets/claude_task2.png)` *(drop screenshot into `/assets`)*
+- **Screenshot:** `![Claude Task 2](assets/claude_task2.png)`
 
 ---
 
